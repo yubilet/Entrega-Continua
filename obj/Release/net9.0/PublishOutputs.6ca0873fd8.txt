@@ -1,0 +1,7 @@
+C:\Users\User\Desktop\Electiva 2\Entrega Continua\HolaMundoApp\bin\Release\net9.0\publish\HolaMundoApp.exe
+C:\Users\User\Desktop\Electiva 2\Entrega Continua\HolaMundoApp\bin\Release\net9.0\publish\appsettings.Development.json
+C:\Users\User\Desktop\Electiva 2\Entrega Continua\HolaMundoApp\bin\Release\net9.0\publish\appsettings.json
+C:\Users\User\Desktop\Electiva 2\Entrega Continua\HolaMundoApp\bin\Release\net9.0\publish\HolaMundoApp.dll
+C:\Users\User\Desktop\Electiva 2\Entrega Continua\HolaMundoApp\bin\Release\net9.0\publish\HolaMundoApp.deps.json
+C:\Users\User\Desktop\Electiva 2\Entrega Continua\HolaMundoApp\bin\Release\net9.0\publish\HolaMundoApp.runtimeconfig.json
+C:\Users\User\Desktop\Electiva 2\Entrega Continua\HolaMundoApp\bin\Release\net9.0\publish\HolaMundoApp.pdb
